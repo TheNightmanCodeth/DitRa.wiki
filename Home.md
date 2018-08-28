@@ -1,0 +1,3 @@
+Welcome to the DitRa wiki!
+
+Here's where I'll create contribution guides and building tutorials. Since this is a reddit application, it requires OAuth secret keys to build and run. You can learn about adding your own secret keys [here](). The build also requires a keysigning certificate to complete. You can learn how to generate your own [here](). I'll also have a write-up on the code structure [here]() for people who would like to help with code.
