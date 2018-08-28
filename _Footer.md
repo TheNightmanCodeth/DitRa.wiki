@@ -1,0 +1,1 @@
+This page has a footer now
