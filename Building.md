@@ -7,6 +7,8 @@ Make sure you [install flutter](https://flutter.io/get-started/install/) for you
 **Generate your secrets.json**
 [Check out this page of the wiki for instructions on generating your secrets.json](https://github.com/TheNightmanCodeth/DitRa/wiki/Generating-Secrets.json)
 
+## Optional
+
 **Generate a keysign certificate**
 [Check out this page of the wiki for instructions on setting up your keysigning certificate](https://github.com/TheNightmanCodeth/DitRa/wiki/Creating-keysign-certificate)
 
